@@ -1,0 +1,14 @@
+# MCArepair Configuration File
+
+# Detection interval (minutes)
+detection-interval: 60
+
+# Whether to automatically detect when world loads
+auto-detect-on-world-load: true
+
+# Logging settings
+logging:
+  # Enable logging
+  enabled: true
+  # Log level (INFO, WARNING, SEVERE)
+  level: INFO

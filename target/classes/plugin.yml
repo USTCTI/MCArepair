@@ -1,0 +1,12 @@
+name: MCArepair
+version: ${project.version}
+main: cn.fzaao.mcarepair.MCArepair
+api-version: 1.21
+author: FZAoao
+description: MCA File Detection and Repair Plugin
+commands:
+  mcarepair:
+    description: MCArepair Plugin Command
+    usage: /<command> [check|detect|reload|help]
+    permission: mcarepair.use
+    permission-message: You do not have permission to use this command!

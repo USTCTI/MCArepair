@@ -1,0 +1,31 @@
+# MCArepair - English Language File
+
+# Commands
+commands:
+  check: "Detect all MCA files"
+  detect: "Detect all MCA files"
+  reload: "Reload plugin configuration"
+  help: "Show help message"
+
+# Messages
+messages:
+  no_permission: "You do not have permission to use this command!"
+  starting_detection: "Starting to detect MCA files..."
+  detection_completed: "MCA file detection completed - Total: {total}, Missing: {missing}, Corrupted: {corrupted}"
+  config_reloaded: "Plugin configuration has been reloaded!"
+  config_reloaded_by: "Plugin configuration reloaded by: {player}"
+  world_loaded: "World loaded: {world}"
+  world_unloaded: "World unloaded: {world}"
+  mca_monitoring_enabled: "Enabled MCA monitoring for world: {world}"
+
+# Log messages
+log:
+  mca_file_lost: "MCA file lost: {file} (world: {world})"
+  mca_file_corrupted: "MCA file possibly corrupted: {file} (world: {world})"
+  failed_to_read: "Failed to read MCA file: {file} - {error}"
+  error_traversing: "Error traversing region file: {error}"
+  failed_to_create_log: "Failed to create log file: {error}"
+  failed_to_write_log: "Failed to write to log file: {error}"
+  total_files: "Total files: {total}"
+  missing_files: "Missing files: {missing}"
+  corrupted_files: "Corrupted files: {corrupted}"

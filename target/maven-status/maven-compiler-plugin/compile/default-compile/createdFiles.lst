@@ -1,0 +1,5 @@
+cn\fzaao\mcarepair\listener\WorldLoadListener.class
+cn\fzaao\mcarepair\command\MCACommand.class
+cn\fzaao\mcarepair\task\MCADetectorTask$1.class
+cn\fzaao\mcarepair\task\MCADetectorTask.class
+cn\fzaao\mcarepair\MCArepair.class
